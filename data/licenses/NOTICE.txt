@@ -1,0 +1,22 @@
+Map data notices
+
+1. Historical borders
+   aourednik/historical-basemaps
+   https://github.com/aourednik/historical-basemaps
+   License: GNU GPL v3. See historical-basemaps-GPL-3.0.txt
+   The files in data/maps/historical/ are simplified derivatives.
+   Language-family labels were added for this site.
+
+2. Today's countries
+   Natural Earth 1:110m Admin 0 Countries
+   https://www.naturalearthdata.com/
+   Public domain. Made with Natural Earth.
+
+3. Present-day language families
+   Glottography asher2007world, contemporary families
+   https://github.com/Glottography/asher2007world
+   License: CC-BY-4.0
+   Cite: Asher, R. E. and Christopher J. Moseley (eds.) 2007.
+   Atlas of the World's Languages. 2nd edn. Routledge.
+   Derived dataset: Glottography Consortium.
+   The file data/maps/families-today.json is a simplified derivative.
